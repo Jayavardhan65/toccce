@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: field-and-folk
+    runtime: static
+    buildCommand: npm run build
+    staticPublishPath: dist
+    autoDeploy: true
